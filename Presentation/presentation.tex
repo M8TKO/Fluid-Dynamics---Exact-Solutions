@@ -1,0 +1,32 @@
+\documentclass{beamer}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{most}
+
+% Define colors for Navier-Stokes terms
+\definecolor{nsConvective}{RGB}{196, 60, 60}       % Red - convective terms
+\definecolor{nsPressure}{RGB}{33, 113, 181}        % Blue - pressure gradient
+\definecolor{nsViscous}{RGB}{0, 128, 0}            % Green - viscous terms
+\definecolor{nsForce}{RGB}{123, 31, 162}           % Purple - body force
+\definecolor{nsDefBox}{RGB}{245, 245, 255}         % Light blue background
+\definecolor{nsEqBox}{RGB}{255, 250, 240}          % Light orange background
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\title{Navier-Stokes}
+\subtitle{Primjeri egzaktnih rješenja}
+\author{Matko Petričić}
+\institute{PMF-MO Zagreb}
+\date{\today}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\input{Primjeri/uvod.tex}
+\input{Primjeri/ClassicalCouettePoiseuille.tex}
+
+\end{document}

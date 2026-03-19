@@ -1,0 +1,57 @@
+\begin{frame}
+    \frametitle{Klasični Couette-Poiseuilleov tok}
+    \framesubtitle{Pretpostavke i rubni uvjeti I}
+    \begin{tcolorbox}[colback=nsDefBox, colframe=nsPressure, boxrule=1.5pt, rounded corners, title=Domena]
+        Kanal u $\mathbb{R}^3$ omeđen ravninama $y = 0$ i $y = h$. Fludi ulazi na 
+        donjoj sjenci i izlazi na gornjoj sjenci istom brzinom.
+    \end{tcolorbox}
+    
+    \vspace{0.5em}
+    
+    \begin{tcolorbox}[colback=nsEqBox, colframe=nsConvective, boxrule=1.5pt, rounded corners, title=Polje brzine]
+        \[
+        \mathbf{v} = \begin{pmatrix} \textcolor{nsConvective}{u(y)} \\ \textcolor{nsConvective}{v(y)} \\ 0 \end{pmatrix}
+        \]
+    \end{tcolorbox}
+\end{frame}
+
+\begin{frame}
+    \frametitle{Klasični Couette-Poiseuilleov tok}
+    \framesubtitle{Pretpostavke i rubni uvjeti II}
+    
+    \begin{tcolorbox}[boxsep=1pt, colback=nsDefBox, colframe=nsPressure, boxrule=1.5pt, rounded corners, title=Pretpostavke]
+        \begin{itemize}
+            \item \textcolor{nsConvective}{Vremenski invarijantno}: $\frac{\partial}{\partial t} = 0$
+            \item \textcolor{nsConvective}{Neovisno o $x$ i $z$}: $\frac{\partial}{\partial x} = \frac{\partial}{\partial z} = 0$
+        \end{itemize}
+    \end{tcolorbox}
+    
+    \vspace{0.5em}
+    
+    \begin{tcolorbox}[colback=nsEqBox, colframe=nsConvective, boxrule=1.5pt, rounded corners, title=Rubni uvjeti]
+            $$u(0) = 0, \quad v(0) = V \quad \text{(donja stjenka)}$$
+            $$ u(h) = U, \quad v(h) = V \quad \text{(gornja stjenka)}$$
+    \end{tcolorbox}
+\end{frame}
+
+\begin{frame}
+    \frametitle{Klasični Couette-Poiseuilleov tok}
+    \framesubtitle{Nužni uvjeti na rješenje}
+    
+    \begin{tcolorbox}[colback=nsDefBox, colframe=nsPressure, boxrule=1.5pt, rounded corners, title=Redukcija jednadžbi]
+        \begin{itemize}
+            \item \textcolor{nsConvective}{UI}: $v \equiv V$ (brzina u $y$-smjeru konstanta)
+            \item k2: $p = p(x)$ (tlak ovisi samo o $x$)
+            \item k1: 
+            $$V \frac{\partial u}{\partial y} = -\frac{1}{\rho} \frac{dp}{dx} + \nu \frac{\partial^2 u}{\partial y^2}$$
+            \item Ovisnost o $x$ i $y$: $\frac{dp}{dx} \equiv -P$ 
+        \end{itemize}
+    \end{tcolorbox}
+    
+    \begin{tcolorbox}[colback=nsEqBox, colframe=nsViscous, boxrule=1.5pt, rounded corners, title=Rješenje]
+        \[
+        u(y) = \frac{P}{\rho V}\, y + U \left(1 - \frac{Ph}{\rho UV}\right) \frac{1 - e^{Vy/\nu}}{1 - e^{R}}
+        \]
+        gdje je $R = \frac{Vh}{\nu}$ \textcolor{nsForce}{Reynoldsov broj}
+    \end{tcolorbox}
+\end{frame}
